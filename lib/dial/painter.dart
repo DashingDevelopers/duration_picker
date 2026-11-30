@@ -4,7 +4,7 @@ import 'package:duration_picker/base_unit.dart';
 import 'package:duration_picker/constants.dart';
 import 'package:duration_picker/dial/text.dart';
 import 'package:duration_picker/localization/localization.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Use [DialPainter] to style the durationPicker to your style.
 class DialPainter extends CustomPainter {
@@ -59,7 +59,7 @@ class DialPainter extends CustomPainter {
       canvas.drawCircle(
         centerPoint,
         radius,
-        Paint()..color = accentColor.withOpacity((i == 0) ? 0.3 : 0.1),
+        Paint()..color = accentColor.withValues(alpha: (i == 0) ? 0.3 : 0.1),
       );
     }
 
@@ -122,7 +122,7 @@ class DialPainter extends CustomPainter {
     final elapsedPainter = Paint()
       ..style = PaintingStyle.stroke
       ..strokeCap = StrokeCap.round
-      ..color = accentColor.withOpacity(0.3)
+      ..color = accentColor.withValues(alpha: 0.3)
       ..isAntiAlias = true
       ..strokeWidth = radius * 0.12;
 

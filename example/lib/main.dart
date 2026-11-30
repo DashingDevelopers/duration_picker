@@ -1,6 +1,6 @@
 import 'package:duration_picker/base_unit.dart';
 import 'package:duration_picker/duration_picker.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 
 void main() => runApp(const MyApp());

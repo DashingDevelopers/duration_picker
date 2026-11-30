@@ -6,7 +6,7 @@ import 'package:duration_picker/constants.dart';
 import 'package:duration_picker/dial/painter.dart';
 import 'package:duration_picker/dial/text.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/semantics.dart';
 
 /// Use [DialPainter] to style the durationPicker to your style.

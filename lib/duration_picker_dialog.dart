@@ -3,7 +3,7 @@ import 'dart:math' as math;
 import 'package:duration_picker/base_unit.dart';
 import 'package:duration_picker/constants.dart';
 import 'package:duration_picker/dial/dial.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/semantics.dart';
 
 /// A duration picker designed to appear inside a popup dialog.
@@ -115,7 +115,7 @@ class DurationPickerDialogState extends State<DurationPickerDialog> {
 
     final Widget actions = ButtonBarTheme(
       data: ButtonBarTheme.of(context),
-      child: ButtonBar(
+      child: OverflowBar(
         children: <Widget>[
           TextButton(
             onPressed: _handleCancel,
@@ -191,7 +191,7 @@ class DurationPickerDialogState extends State<DurationPickerDialog> {
 
     return Theme(
       data: theme.copyWith(
-        dialogBackgroundColor: Colors.transparent,
+        dialogTheme: DialogThemeData(backgroundColor: Colors.transparent),
       ),
       child: dialog,
     );

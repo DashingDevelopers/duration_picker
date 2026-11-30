@@ -1,7 +1,7 @@
 import 'package:duration_picker/base_unit.dart';
 import 'package:duration_picker/constants.dart';
 import 'package:duration_picker/dial/dial.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The [DurationPicker] widget.
 class DurationPicker extends StatelessWidget {
